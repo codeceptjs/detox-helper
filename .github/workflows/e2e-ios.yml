@@ -31,9 +31,9 @@ jobs:
 
       - name: Install macOS dependencies
         run: |
-          brew update
           brew trust wix/brew
           brew tap wix/brew
+          brew update
           brew install applesimutils
         env:
           HOMEBREW_NO_AUTO_UPDATE: 1
