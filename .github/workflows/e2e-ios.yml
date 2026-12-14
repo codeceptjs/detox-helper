@@ -31,6 +31,7 @@ jobs:
 
       - name: Install macOS dependencies
         run: |
+          brew update
           brew trust wix/brew
           brew tap wix/brew
           brew install applesimutils
